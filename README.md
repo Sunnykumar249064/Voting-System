@@ -23,5 +23,4 @@ Welcome to the **Voting System** project! This is a simple Python-based program 
    ```bash
    python voting_system.py
 
-Author
-Sunny Kumar
+Author - Sunny Kumar
